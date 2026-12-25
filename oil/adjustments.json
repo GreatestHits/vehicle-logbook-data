@@ -1,7 +1,13 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-25T03:02:35+08:00",
+ "updatedAt": "2026-12-25T14:38:58+08:00",
  "items": [
+  {
+   "window": "2026-12-24",
+   "direction": "down",
+   "gasolinePerTon": -300,
+   "source": "价格变化推算"
+  },
   {
    "window": "2026-12-10",
    "direction": "stranded",
